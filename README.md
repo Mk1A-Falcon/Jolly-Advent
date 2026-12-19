@@ -11,3 +11,8 @@ Currently it has the following functionalities :3
 The best guide I would recommend is the stardance [guide!](https://stardance.hackclub.com/missions/slack-bot/guide)-
 1. Get your App tokens and Bot tokens from creating a new bot at api.slack.com/apps.
 2. Create a .env file and assign values as mentioned in [.env.example](.env.example)
+3. Add the following bot permissions and events from the dashboard-
+<img src="./readme/image.png">
+<img src="./readme/image copy.png">  
+
+4. Run `node index.js`
