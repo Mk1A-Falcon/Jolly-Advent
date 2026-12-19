@@ -23,8 +23,11 @@ app.event("member_joined_channel", async ({event,client}) => {
     })
   }
   else{
-    await client.chat.postEphemeral
-  }
+    await client.chat.postEphemeral ({
+      channel : event.channel,
+      text: `:hii: _*Welcome to <#${event.channel}>*_ :3c:\n<@U0CU3UF36HG> was added to this channel but not configured :thinkies: Consider letting the channel managers know! :yay:`
+    });
+  };
 });
 
 (async () => {
