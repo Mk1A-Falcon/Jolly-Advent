@@ -15,3 +15,7 @@ app.command("/jolly-advent", async ({command,ack,respond}) => {
   });
 });
 
+(async () => {
+  await app.start();
+  console.log("bot is running!");
+})();
