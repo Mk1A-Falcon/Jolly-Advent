@@ -30,6 +30,20 @@ app.event("member_joined_channel", async ({event,client}) => {
   };
 });
 
+app.message(/Jolly/i, async ({message,say}) => {
+  try {
+    await say ({
+      text: `_I am pretty jolly this time of the year :happi:_`
+    });
+  }
+  catch (err) {
+    console.log(err);
+    await say ({
+      text: "<@U0CU3UF36HG> wanted to make a joke on how jolly it was but failed so.... :pf:"
+    });
+  }
+});
+
 (async () => {
   await app.start();
   console.log("bot is running!");
