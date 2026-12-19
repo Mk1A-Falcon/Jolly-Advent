@@ -15,6 +15,18 @@ app.command("/jolly-advent", async ({command,ack,respond}) => {
   });
 });
 
+app.event("member_joined_channel", async ({event,client}) => {
+  if (event.channel === `C0CU66GBXLZ`) {
+    await client.chat.postMessage ({
+      channel : event.channel,
+      text: `*WELCOME TO <#C0CU66GBXLZ>* :sho: <@${event.user}> :hii:\n_HAPPY HOLIDAYS :3c:_ I replace the baguette slackbot for welcomes during the winter breaks :happi:\n\nAnyways feel free to check out the rules too!`
+    })
+  }
+  else{
+    await client.chat.postEphemeral
+  }
+});
+
 (async () => {
   await app.start();
   console.log("bot is running!");
